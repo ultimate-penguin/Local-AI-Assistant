@@ -35,6 +35,9 @@ A desktop AI chatbot built with **Python**, **Tkinter**, **LangChain**, and **La
 - **Session-only history:** Conversation turns persist while the window is open and reset on exit.
 
 ---
+## Graph Structure
+<img width="350" height="350" alt="graph" src="https://github.com/user-attachments/assets/fca2984b-9d4d-4f71-9094-6e33ed579c89" />
+
 
 ## Tech Stack
 
