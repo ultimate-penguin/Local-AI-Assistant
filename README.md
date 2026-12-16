@@ -34,6 +34,9 @@ A desktop AI chatbot built with **Python**, **Tkinter**, **LangChain**, and **La
   - Avatar images (neutral,thinking,happy)
 - **Session-only history:** Conversation turns persist while the window is open and reset on exit.
 
+  <img width="300" height="300" alt="IMG_1576" src="https://github.com/user-attachments/assets/67a7e5fa-01f8-4020-8ba8-83f1b2201011" />
+
+
 ---
 ## Graph Structure
 <img width="350" height="350" alt="graph" src="https://github.com/user-attachments/assets/fca2984b-9d4d-4f71-9094-6e33ed579c89" />
