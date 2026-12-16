@@ -1,0 +1,7 @@
+pillow
+langchain-ollama
+langchain-core
+langgraph
+langchain-chroma
+langchain-text-splitters
+pypdf
