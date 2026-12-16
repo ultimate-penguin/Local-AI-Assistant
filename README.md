@@ -93,7 +93,7 @@ https://github.com/user-attachments/assets/57e871e0-447b-4fa4-ae72-53b666ccc970
 
 ```text
 .
-├── app.py                  # Main application (Tkinter UI, LangGraph workflow, tools, JSON state)
+├── chat_app.py                  # Main application (Tkinter UI, LangGraph workflow, tools, JSON state)
 ├── assets/                 # sample avatar images (neutral, thinking, happy) ,prompt
 ├── test/                   # sample document for rag test+answers      
 ├── requirements.txt
@@ -121,8 +121,9 @@ https://github.com/user-attachments/assets/57e871e0-447b-4fa4-ae72-53b666ccc970
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/](https://github.com/)[your-username]/[your-repo-name].git
-   cd [your-repo-name]
+   git clone https://github.com/ultimate-penguin/Local-AI-Assistant.git
+
+   cd Local-AI-Assistant
    ```
 
 2. Create and activate a virtual environment (recommended):
@@ -148,7 +149,7 @@ https://github.com/user-attachments/assets/57e871e0-447b-4fa4-ae72-53b666ccc970
 
 ## How to Use
 
-1. **Launch:** Open `app.py` to read the time-aware greeting generated from your last JSON timestamp. (Initial launch will shows an error in chat box because JSON files are not created yet, fill out the information in setting window. close the program and relaunch.)
+1. **Launch:** Open `chat_app.py` to read the time-aware greeting generated from your last JSON timestamp. (Initial launch will shows an error in chat box because JSON files are not created yet, fill out the information in setting window. close the program and relaunch.)
 2. **Configure:** Open the **Settings** window to set your name, initial prompt, user birthday,AI birthday, and upload avatar images.
 3. **Attach a Document (Optional):** Load a `.pdf`, `.txt`, or `.md` file so the AI can use `search_docs` to answer questions grounded in your document.
 4. **Chat:** Send messages and watch the avatar respond to the AI's mood and `date` / `search_docs` tool calls. Closing the app clears the active chat session.
